@@ -1,0 +1,27 @@
+body {
+    background-color:#120c06;
+    color:#f4eade;
+    font-family: sans-serif;
+}
+img {
+  transition :transform 0.4s ease, box-shadow 0.4 ease;
+}
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+}
+.mystery-word {
+    position: absolute;
+    left: 55%;
+    top: 30%;
+    width: 400px;
+    
+    font-size: 32px;
+    font-style: italic;
+    font-weight: 300;
+    color: #ffd700;
+    
+    text-shadow: 0 0 15px rgba(254, 215, 0, 0.5);
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
